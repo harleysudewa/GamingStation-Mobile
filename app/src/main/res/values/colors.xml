@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="bg_dark">#0A0A0C</color> <!-- Main background -->
+    <color name="card_dark">#141416</color> <!-- Card background -->
+    <color name="input_dark">#1E1E24</color> <!-- Input/Button background -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="accent_color">#FFFFFF</color>
+    <color name="border_color">#2A2A30</color> <!-- Subtle borders -->
+    <color name="success_color">#4CAF50</color>
+    <color name="error_color">#F44336</color>
+</resources>

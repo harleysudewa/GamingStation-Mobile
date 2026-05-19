@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gaming Station</string>
+    <!-- Ganti sesuai URL server Anda, contoh: https://api.domain.com -->
+    <string name="api_base_url">https://api-rgcserver.kertajaya.com</string>
+</resources>
